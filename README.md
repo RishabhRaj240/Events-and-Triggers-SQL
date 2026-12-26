@@ -16,8 +16,8 @@ This project demonstrates how **Triggers** and **Events** automate database oper
 - MySQL Workbench
 
 ## 🗄 Query
-<img width="1408" height="881" alt="Screenshot 2026-12-26 at 5 56 53 PM" src="https://github.com/user-attachments/assets/3a9383d0-7f64-4a8f-a125-35d460a44654" />
-<img width="1408" height="881" alt="Screenshot 2026-12-26 at 6 02 12 PM" src="https://github.com/user-attachments/assets/ffca5388-ed9c-4078-a45e-7e1b8114b4da" />
+<img width="1160" height="788" alt="Screenshot 2026-12-26 at 6 13 49 PM" src="https://github.com/user-attachments/assets/7ae713d7-681a-4b59-9e46-3ac194fca464" />
+<img width="1108" height="769" alt="Screenshot 2026-12-26 at 6 14 09 PM" src="https://github.com/user-attachments/assets/7fd70f58-2d30-43f6-b50b-544952b4008b" />
 
 🎯 Project Goal
 
